@@ -1,1 +1,1 @@
-{"versionCode":10557,"versionName":"1.5.57","apkUrl":"https://github.com/neor2403/replaybox-updates-7q3m9x/releases/download/v1.5.57/replaybox-1.5.57.apk","notes":"Barre de progression du telechargement de mise a jour (% et Mo)."}
+{"versionCode":10558,"versionName":"1.5.58","apkUrl":"https://github.com/neor2403/replaybox-updates-7q3m9x/releases/download/v1.5.58/replaybox-1.5.58.apk","notes":"Correction du partage du APK de mise a jour via FileProvider (le contenu content:// pointait vers le mauvais chemin)."}
