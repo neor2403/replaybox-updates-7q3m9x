@@ -1,6 +1,1 @@
-{
-  "versionCode": 10578,
-  "versionName": "1.5.78",
-  "apkUrl": "https://github.com/neor2403/replaybox-updates-7q3m9x/releases/download/v1.5.78/replaybox-1.5.78.apk",
-  "notes": "Quoi regarder: icône ampoule, animation chargement, timeout API 120s, correctifs focus/affichage."
-}
+{"versionCode": 10580, "versionName": "1.5.80", "apkUrl": "https://github.com/neor2403/replaybox-updates-7q3m9x/releases/download/v1.5.80/replaybox-1.5.80.apk", "notes": "Quoi regarder: focus rail corrige, genres defilants, animation chargement complete."}
